@@ -1,0 +1,8 @@
+2026-01-01T09:00:00Z INFO [checkout] Order received
+2026-01-01T09:00:01Z ERROR [checkout] HTTP 503 after 125 ms request_id=demo-001
+2026-01-01T09:00:02Z ERROR [checkout] HTTP 503 after 190 ms request_id=demo-002
+{"timestamp":"2026-01-01T09:00:03Z","level":"ERROR","logger":"checkout","message":"HTTP 503 after 140 ms request_id=demo-003"}
+2026-01-01T09:00:04Z WARNING [inventory] Low inventory: JARS
+2026-01-01T09:00:05Z ERROR [inventory] Sync failed order_id=demo-004
+garbled synthetic record
+2026-01-01T09:00:06Z ERROR [inventory] Sync failed order_id=demo-099
